@@ -1,0 +1,13 @@
+[project]
+name = "cellfm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9,<3.10"
+dependencies = [
+    "mindspore==2.3.0",
+    "scanpy==1.10",
+    "scib==1.1.5",
+    "torch>=2.8.0",
+    "ipykernel",
+]
